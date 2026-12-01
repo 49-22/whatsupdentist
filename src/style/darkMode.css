@@ -48,6 +48,18 @@
   color: #ffffff;
 }
 
+.dark-mode .hero-ghost-btn {
+  color: #f8fafc;
+  background: rgba(17, 24, 39, 0.55);
+  border-color: #94a3b8;
+}
+
+.dark-mode .hero-ghost-btn:hover {
+  color: #f8fafc;
+  background: #263648;
+  border-color: #cbd5e1;
+}
+
 .dark-mode .btn-outline-primary,
 .dark-mode .btn-outline-light {
   color: #f8fafc;
@@ -78,6 +90,70 @@
   background-color: rgba(17, 24, 39, 0.95) !important;
   color: #f8fafc;
   border: 1px solid #334155;
+}
+
+.dark-mode .tooth-game {
+  background-color: #1f2937;
+  border-color: #334155;
+}
+
+.dark-mode .tooth-game-score,
+.dark-mode .tooth-game-play-area,
+.dark-mode .tooth-game-result {
+  background-color: #263648;
+}
+
+.dark-mode .tooth-game-score small,
+.dark-mode .tooth-game-instruction {
+  color: #e2e8f0;
+}
+
+.dark-mode .tooth-game-tool,
+.dark-mode .tooth-game-tip {
+  background-color: #111827;
+}
+
+.dark-mode .tooth-game-tool {
+  color: #f8fafc;
+  border-color: #475569;
+}
+
+.dark-mode .tooth-game-tool.is-selected {
+  background-color: #173c30;
+  border-color: #52a879;
+}
+
+.dark-mode .tooth-game-tip {
+  color: #e2e8f0;
+}
+
+.dark-mode .tooth-game-tooth-shape,
+.dark-mode .tooth-game-neighbor {
+  fill: #f1f5f9;
+  stroke: #8eb6ad;
+}
+
+.dark-mode .tooth-game-smile,
+.dark-mode .tooth-game-arm,
+.dark-mode .tooth-game-foot {
+  stroke: #234655;
+}
+
+.dark-mode .tooth-game-eye {
+  fill: #234655;
+}
+
+.dark-mode .tooth-game-character-name {
+  color: #f8fafc;
+}
+
+.dark-mode .tooth-game-action,
+.dark-mode .tooth-game-result > p {
+  color: #e2e8f0;
+}
+
+.dark-mode .tooth-game-storage-message {
+  color: #f4d29e;
 }
 
 .dark-mode .navbar-nav .nav-link {

@@ -163,9 +163,12 @@ function HeroSection() {
             <p className="eyebrow">Virtual dental care, made simple</p>
             <h1 className="hero-title">Show us your smile.<br /><em>We’ll show you what’s next.</em></h1>
             <p className="fs-5 mb-4">Send a short video of your dental concern and get a clear first opinion from a dentist, without the first trip to a clinic.</p>
-            <div className="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
-              <Link to="/booking" className="custom-btn">Start with ₹100</Link>
-              <a href="#video-guide" className="hero-text-link">See how to send your video <span aria-hidden="true">↓</span></a>
+            <div className="hero-actions">
+              <Link to="/booking" className="custom-btn hero-booking-button">Book your <span>₹100 smile consultation</span></Link>
+              <div className="hero-quick-links">
+                <a href="#tooth-detective" className="hero-ghost-btn">Play Tilly’s tooth game <span aria-hidden="true">↓</span></a>
+                <a href="#video-guide" className="hero-ghost-btn">See how to send your video <span aria-hidden="true">↓</span></a>
+              </div>
             </div>
             <div className="hero-meta"><span>✓ Dentist-reviewed</span><span>✓ WhatsApp-friendly</span><span>✓ No equipment needed</span></div>
           </div>
@@ -190,4 +193,3 @@ function HeroSection() {
 }
 
 export default HeroSection;
-

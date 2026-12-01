@@ -231,6 +231,7 @@ import TrustSection from './TrustSection';
 import { TestimonialSection } from './TestimonialCard';
 import NewsletterSection from './NewsletterSection';
 import VideoGuideSection from './VideoGuideSection';
+import ToothDetective from './ToothDetective';
 
 function Home() {
   return (
@@ -238,6 +239,7 @@ function Home() {
       <HeroSection />
       <VideoGuideSection />
       <IntroSection />
+      <ToothDetective />
       <FeatureSection />
       <TrustSection />
       <ServiceSection />
@@ -248,4 +250,3 @@ function Home() {
 }
 
 export default Home;
-
