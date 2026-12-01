@@ -2,6 +2,17 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Deploying to Cloudflare Pages
+
+Pushes to `master` build the site with `npm run build` and deploy the `build` directory to the Cloudflare Pages project `whatsupdentist`. A deployment can also be started manually from the GitHub Actions tab.
+
+To enable deployments, create a GitHub Actions environment named `production` and add these environment secrets:
+
+- `CLOUDFLARE_API_TOKEN` with permission to deploy Cloudflare Pages projects.
+- `CLOUDFLARE_ACCOUNT_ID` for the Cloudflare account that owns the Pages project.
+
+Create the Pages project with the name `whatsupdentist` and configure `whatsupdentist.com` as its custom domain in Cloudflare Pages. The workflow deploys new builds to that project; domain and DNS setup are managed in Cloudflare.
+
 ## Available Scripts
 
 In the project directory, you can run:
