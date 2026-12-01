@@ -4,7 +4,7 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 ## Deploying to Cloudflare Pages
 
-Pushes to `master` build the site with `npm run build` and deploy the `build` directory to the Cloudflare Pages project `whatsupdentist`. A deployment can also be started manually from the GitHub Actions tab.
+Pushes to `master` build the site with `npm run build` and deploy the `build` directory to the Cloudflare Pages project `whatsupdentist`, using its configured production branch, `main`. A deployment can also be started manually from the GitHub Actions tab.
 
 To enable deployments, create a GitHub Actions environment named `production` and add these environment secrets:
 
